@@ -4,7 +4,7 @@
     "api_id": 769,
     "flag": "🇲🇽",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:23:41.076Z",
+    "fetched_at": "2027-01-02T06:15:08.140Z",
     "group": "A",
     "confederation": "CONCACAF"
   },
@@ -13,7 +13,7 @@
     "api_id": 774,
     "flag": "🇿🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:23:48.094Z",
+    "fetched_at": "2027-01-02T06:15:15.124Z",
     "group": "A",
     "confederation": "CAF"
   },
@@ -22,7 +22,7 @@
     "api_id": 772,
     "flag": "🇰🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:23:55.131Z",
+    "fetched_at": "2027-01-02T06:15:22.100Z",
     "group": "A",
     "confederation": "AFC"
   },
@@ -31,7 +31,7 @@
     "api_id": 798,
     "flag": "🇨🇿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:02.225Z",
+    "fetched_at": "2027-01-02T06:15:29.156Z",
     "group": "A",
     "confederation": "UEFA"
   },
@@ -40,7 +40,7 @@
     "api_id": 828,
     "flag": "🇨🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:09.199Z",
+    "fetched_at": "2027-01-02T06:15:36.126Z",
     "group": "B",
     "confederation": "CONCACAF"
   },
@@ -49,7 +49,7 @@
     "api_id": 1060,
     "flag": "🇧🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:16.155Z",
+    "fetched_at": "2027-01-02T06:15:43.103Z",
     "group": "B",
     "confederation": "UEFA"
   },
@@ -58,7 +58,7 @@
     "api_id": 8030,
     "flag": "🇶🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:23.155Z",
+    "fetched_at": "2027-01-02T06:15:50.015Z",
     "group": "B",
     "confederation": "AFC"
   },
@@ -67,7 +67,7 @@
     "api_id": 788,
     "flag": "🇨🇭",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:30.130Z",
+    "fetched_at": "2027-01-02T06:15:56.989Z",
     "group": "B",
     "confederation": "UEFA"
   },
@@ -76,7 +76,7 @@
     "api_id": 764,
     "flag": "🇧🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:37.149Z",
+    "fetched_at": "2027-01-02T06:16:03.975Z",
     "group": "C",
     "confederation": "CONMEBOL"
   },
@@ -85,7 +85,7 @@
     "api_id": 815,
     "flag": "🇲🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:44.496Z",
+    "fetched_at": "2027-01-02T06:16:10.953Z",
     "group": "C",
     "confederation": "CAF"
   },
@@ -94,7 +94,7 @@
     "api_id": 836,
     "flag": "🇭🇹",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:51.530Z",
+    "fetched_at": "2027-01-02T06:16:17.869Z",
     "group": "C",
     "confederation": "CONCACAF"
   },
@@ -103,7 +103,7 @@
     "api_id": 8873,
     "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:24:58.573Z",
+    "fetched_at": "2027-01-02T06:16:24.844Z",
     "group": "C",
     "confederation": "UEFA"
   },
@@ -112,7 +112,7 @@
     "api_id": 771,
     "flag": "🇺🇸",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:05.600Z",
+    "fetched_at": "2027-01-02T06:16:31.760Z",
     "group": "D",
     "confederation": "CONCACAF"
   },
@@ -121,7 +121,7 @@
     "api_id": 761,
     "flag": "🇵🇾",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:12.572Z",
+    "fetched_at": "2027-01-02T06:16:38.771Z",
     "group": "D",
     "confederation": "CONMEBOL"
   },
@@ -130,7 +130,7 @@
     "api_id": 779,
     "flag": "🇦🇺",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:19.603Z",
+    "fetched_at": "2027-01-02T06:16:45.825Z",
     "group": "D",
     "confederation": "AFC"
   },
@@ -139,7 +139,7 @@
     "api_id": 803,
     "flag": "🇹🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:26.680Z",
+    "fetched_at": "2027-01-02T06:16:52.735Z",
     "group": "D",
     "confederation": "UEFA"
   },
@@ -148,7 +148,7 @@
     "api_id": 759,
     "flag": "🇩🇪",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:33.989Z",
+    "fetched_at": "2027-01-02T06:16:59.648Z",
     "group": "E",
     "confederation": "UEFA"
   },
@@ -157,7 +157,7 @@
     "api_id": 9460,
     "flag": "🇨🇼",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:41.034Z",
+    "fetched_at": "2027-01-02T06:17:06.637Z",
     "group": "E",
     "confederation": "CONCACAF"
   },
@@ -166,7 +166,7 @@
     "api_id": 1935,
     "flag": "🇨🇮",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:48.095Z",
+    "fetched_at": "2027-01-02T06:17:13.612Z",
     "group": "E",
     "confederation": "CAF"
   },
@@ -175,7 +175,7 @@
     "api_id": 791,
     "flag": "🇪🇨",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:25:55.112Z",
+    "fetched_at": "2027-01-02T06:17:20.587Z",
     "group": "E",
     "confederation": "CONMEBOL"
   },
@@ -184,7 +184,7 @@
     "api_id": 8601,
     "flag": "🇳🇱",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:02.092Z",
+    "fetched_at": "2027-01-02T06:17:27.560Z",
     "group": "F",
     "confederation": "UEFA"
   },
@@ -193,7 +193,7 @@
     "api_id": 766,
     "flag": "🇯🇵",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:09.058Z",
+    "fetched_at": "2027-01-02T06:17:34.543Z",
     "group": "F",
     "confederation": "AFC"
   },
@@ -202,7 +202,7 @@
     "api_id": 792,
     "flag": "🇸🇪",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:16.028Z",
+    "fetched_at": "2027-01-02T06:17:41.528Z",
     "group": "F",
     "confederation": "UEFA"
   },
@@ -211,7 +211,7 @@
     "api_id": 802,
     "flag": "🇹🇳",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:22.998Z",
+    "fetched_at": "2027-01-02T06:17:48.439Z",
     "group": "F",
     "confederation": "CAF"
   },
@@ -220,7 +220,7 @@
     "api_id": 805,
     "flag": "🇧🇪",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:29.968Z",
+    "fetched_at": "2027-01-02T06:17:55.419Z",
     "group": "G",
     "confederation": "UEFA"
   },
@@ -229,7 +229,7 @@
     "api_id": 825,
     "flag": "🇪🇬",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:36.995Z",
+    "fetched_at": "2027-01-02T06:18:02.401Z",
     "group": "G",
     "confederation": "CAF"
   },
@@ -238,7 +238,7 @@
     "api_id": 840,
     "flag": "🇮🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:44.050Z",
+    "fetched_at": "2027-01-02T06:18:09.367Z",
     "group": "G",
     "confederation": "AFC"
   },
@@ -247,7 +247,7 @@
     "api_id": 783,
     "flag": "🇳🇿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:51.019Z",
+    "fetched_at": "2027-01-02T06:18:16.353Z",
     "group": "G",
     "confederation": "OFC"
   },
@@ -256,7 +256,7 @@
     "api_id": 760,
     "flag": "🇪🇸",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:26:57.988Z",
+    "fetched_at": "2027-01-02T06:18:23.333Z",
     "group": "H",
     "confederation": "UEFA"
   },
@@ -265,7 +265,7 @@
     "api_id": 1930,
     "flag": "🇨🇻",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:04.958Z",
+    "fetched_at": "2027-01-02T06:18:30.299Z",
     "group": "H",
     "confederation": "CAF"
   },
@@ -274,7 +274,7 @@
     "api_id": 801,
     "flag": "🇸🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:11.929Z",
+    "fetched_at": "2027-01-02T06:18:37.268Z",
     "group": "H",
     "confederation": "AFC"
   },
@@ -283,7 +283,7 @@
     "api_id": 758,
     "flag": "🇺🇾",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:18.893Z",
+    "fetched_at": "2027-01-02T06:18:44.237Z",
     "group": "H",
     "confederation": "CONMEBOL"
   },
@@ -292,7 +292,7 @@
     "api_id": 773,
     "flag": "🇫🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:25.884Z",
+    "fetched_at": "2027-01-02T06:18:51.208Z",
     "group": "I",
     "confederation": "UEFA"
   },
@@ -301,7 +301,7 @@
     "api_id": 804,
     "flag": "🇸🇳",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:32.932Z",
+    "fetched_at": "2027-01-02T06:18:58.175Z",
     "group": "I",
     "confederation": "CAF"
   },
@@ -310,7 +310,7 @@
     "api_id": 8062,
     "flag": "🇮🇶",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:39.958Z",
+    "fetched_at": "2027-01-02T06:19:05.145Z",
     "group": "I",
     "confederation": "AFC"
   },
@@ -319,7 +319,7 @@
     "api_id": 8872,
     "flag": "🇳🇴",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:46.933Z",
+    "fetched_at": "2027-01-02T06:19:12.128Z",
     "group": "I",
     "confederation": "UEFA"
   },
@@ -328,7 +328,7 @@
     "api_id": 762,
     "flag": "🇦🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:27:53.982Z",
+    "fetched_at": "2027-01-02T06:19:19.383Z",
     "group": "J",
     "confederation": "CONMEBOL"
   },
@@ -337,7 +337,7 @@
     "api_id": 778,
     "flag": "🇩🇿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:00.953Z",
+    "fetched_at": "2027-01-02T06:19:26.851Z",
     "group": "J",
     "confederation": "CAF"
   },
@@ -346,7 +346,7 @@
     "api_id": 816,
     "flag": "🇦🇹",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:07.923Z",
+    "fetched_at": "2027-01-02T06:19:34.388Z",
     "group": "J",
     "confederation": "UEFA"
   },
@@ -355,7 +355,7 @@
     "api_id": 8049,
     "flag": "🇯🇴",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:14.886Z",
+    "fetched_at": "2027-01-02T06:19:41.644Z",
     "group": "J",
     "confederation": "AFC"
   },
@@ -364,7 +364,7 @@
     "api_id": 765,
     "flag": "🇵🇹",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:21.995Z",
+    "fetched_at": "2027-01-02T06:19:48.626Z",
     "group": "K",
     "confederation": "UEFA"
   },
@@ -373,7 +373,7 @@
     "api_id": 1934,
     "flag": "🇨🇩",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:29.072Z",
+    "fetched_at": "2027-01-02T06:19:55.637Z",
     "group": "K",
     "confederation": "CAF"
   },
@@ -382,7 +382,7 @@
     "api_id": 8070,
     "flag": "🇺🇿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:36.138Z",
+    "fetched_at": "2027-01-02T06:20:03.008Z",
     "group": "K",
     "confederation": "AFC"
   },
@@ -391,7 +391,7 @@
     "api_id": 818,
     "flag": "🇨🇴",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:43.177Z",
+    "fetched_at": "2027-01-02T06:20:10.790Z",
     "group": "K",
     "confederation": "CONMEBOL"
   },
@@ -400,7 +400,7 @@
     "api_id": 770,
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:50.265Z",
+    "fetched_at": "2027-01-02T06:20:18.253Z",
     "group": "L",
     "confederation": "UEFA"
   },
@@ -409,7 +409,7 @@
     "api_id": 799,
     "flag": "🇭🇷",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:28:57.281Z",
+    "fetched_at": "2027-01-02T06:20:25.839Z",
     "group": "L",
     "confederation": "UEFA"
   },
@@ -418,7 +418,7 @@
     "api_id": 763,
     "flag": "🇬🇭",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:29:04.357Z",
+    "fetched_at": "2027-01-02T06:20:33.580Z",
     "group": "L",
     "confederation": "CAF"
   },
@@ -427,7 +427,7 @@
     "api_id": 1836,
     "flag": "🇵🇦",
     "error": "API error 403: ",
-    "fetched_at": "2027-01-02T00:29:11.322Z",
+    "fetched_at": "2027-01-02T06:20:41.185Z",
     "group": "L",
     "confederation": "CONCACAF"
   }
